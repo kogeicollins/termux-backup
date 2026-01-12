@@ -1,0 +1,14 @@
+# Backup archives
+backups/
+
+# Logs
+logs/
+
+# Temporary files
+*.log
+*.tar.gz
+
+# Editor files
+*.swp
+*.bak
+
